@@ -1,7 +1,7 @@
 # Cloudmium Browser — releases
 
 **A lighter way to browse.** Cloudmium is a desktop browser built on [Chromium](https://www.chromium.org/), by Leo.
-Website: https://cloudium.tinhtd.info/
+Website: https://cloudmium.tinhtd.info/
 
 ## Download (Windows 10/11, x64)
 
